@@ -152,4 +152,5 @@ dmypy.json
 .png
 *.zip
 SICAR/data/*.zip.part
-/./NULL
+.\NULL
+NULL
